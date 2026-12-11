@@ -299,6 +299,51 @@ nav ul li a:hover::after {
     background: darkgray;
 }
 
+.layer a.project-btn {   
+    margin-top: 20px;
+    line-height: 20px;
+    
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    padding: 12px 24px !important;
+
+    background: white !important;
+    color: gray !important;
+
+    border: 1px solid black !important;
+    border-radius: 50px !important;
+
+    font-size: 14px !important;
+    font-weight: 500 !important;
+
+    white-space: nowrap !important;
+    cursor: pointer !important;
+    text-decoration: none !important;
+
+    position: relative !important;
+}
+
+.layer a.project-btn i {
+    all: unset !important;
+
+    display: inline-block !important;
+    color: black !important;
+    font-family: "Font Awesome 6 Free" !important;
+    font-weight: 900 !important;
+}
+
+.layer a.project-btn span {
+    display: inline-block !important;
+    color: black !important;
+}
+
+
 /* <!-- ---------------CONTACT------------------------- --> */
 
 .contact-left {

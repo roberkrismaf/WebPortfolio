@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image" href="../Images/Logo.jpg">
+    <title>Computer Tech</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+      html { scroll-behavior: smooth; }
+      body { background: black; color: white; min-height: 100vh; }
+
+      /* ---------- top bar ---------- */
+      .topbar { display: flex; align-items: center; justify-content: space-between; padding: 10px 10%; }
+      .topbar img { width: 140px; }
+      .topbar a { color: white; text-decoration: none; font-size: 16px; position: relative; }
+      .topbar a::after {
+        content: ''; width: 0; height: 3px; background: gray;
+        position: absolute; left: 0; bottom: -6px; transition: 0.5s;
+      }
+      .topbar a:hover::after { width: 100%; }
+
+      .container { padding: 0 10%; max-width: 1200px; margin: 0 auto; }
+
+      /* ---------- intro ---------- */
+      .intro { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; padding: 50px 0 30px; }
+      .intro-text { flex: 1 1 420px; }
+      .intro-photo { flex: 0 1 300px; }
+      .intro-photo img { display: block; width: 100%; border-radius: 15px; }
+      .eyebrow { color: gray; font-size: 16px; letter-spacing: 3px; text-transform: uppercase; }
+      .intro h1 { font-size: 60px; font-weight: 600; margin: 8px 0 20px; line-height: 1.15; }
+      .intro p { font-size: 16px; font-weight: 300; line-height: 1.8; color: #ddd; }
+      .intro p + p { margin-top: 14px; }
+      .intro .quote { color: lightyellow; font-style: italic; }
+      .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+      .chips span { background: #262626; border-radius: 30px; padding: 7px 18px; font-size: 13px; font-weight: 300; }
+
+      /* ---------- gallery ---------- */
+      .steps { padding: 40px 0 70px; }
+      .steps h2 { font-size: 40px; font-weight: 600; text-align: center; }
+      .steps .lead { text-align: center; color: gray; font-size: 15px; font-weight: 300; margin: 10px 0 40px; }
+      .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+      figure { background: #262626; border-radius: 10px; overflow: hidden; transition: transform 0.5s, background 0.5s; }
+      figure:hover { transform: translateY(-8px); background: #333; }
+      figure .pic { overflow: hidden; }
+      figure img { display: block; width: 100%; height: auto; transition: transform 0.5s; }
+      figure:hover img { transform: scale(1.04); }
+      figcaption { padding: 18px 22px 22px; font-size: 14px; font-weight: 300; line-height: 1.7; color: #ddd; }
+      figcaption strong { display: block; color: lightyellow; font-weight: 500; font-size: 16px; margin-bottom: 4px; }
+
+      @media (max-width: 700px) {
+        .topbar img { width: 100px; }
+        .intro { padding-top: 30px; gap: 28px; }
+        .intro h1 { font-size: 40px; }
+        .intro p { font-size: 14px; }
+        .intro-photo { flex-basis: 100%; max-width: 300px; margin: 0 auto; }
+        .steps h2 { font-size: 30px; }
+        .grid { grid-template-columns: 1fr; gap: 24px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        figure, figure img { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="topbar">
+      <img src="../Me/logo.png" alt="Logo">
+      <a href="../index.html#portfolio2">&larr; Back to Portfolio</a>
+    </header>
+
+    <main class="container">
+      <section class="intro">
+        <div class="intro-text">
+          <p class="eyebrow">Computer Tech</p>
+          <h1>Hands-on<br>Computer Services</h1>
+          <p class="quote">&ldquo;All parts should go together without forcing.&rdquo;</p>
+          <p>
+            I'm a computer technician by profession. I studied Computer Electronics and Technology at STI,
+            earned my Computer Systems Servicing NC II from TESDA, and worked as a technician at
+            RM Internet Cafe in San Agustin, City of San Fernando, Pampanga (May 2010 &ndash; March 2011).
+          </p>
+          <p>
+            My day-to-day was basic desktop repair, reformatting, and installing software and hardware.
+            It takes a patient mind for tinkering, good hands and sharp eyesight: find the real cause of the
+            problem first, then fix it without forcing anything.
+          </p>
+          <div class="chips">
+            <span>Troubleshooting</span>
+            <span>Desktop Repair</span>
+            <span>Reformat</span>
+            <span>Software Installation</span>
+            <span>Hardware Installation</span>
+          </div>
+        </div>
+        <div class="intro-photo">
+          <img src="../Images/1.jpg" alt="Technician working on the inside of a desktop computer with a screwdriver">
+        </div>
+      </section>
+
+      <section class="steps">
+        <h2>How I Work on a Desktop</h2>
+        <p class="lead">From the first symptom to a working machine.</p>
+        <div class="grid">
+          <figure>
+            <div class="pic"><img src="./Images/repair-1-diagnose.svg" alt="Monitor showing a disk read error, with a magnifying glass and a checklist" loading="lazy"></div>
+            <figcaption><strong>1. Diagnose</strong>Find out what's wrong first: check the power, memory and disk, and read what the error on the screen says.</figcaption>
+          </figure>
+          <figure>
+            <div class="pic"><img src="./Images/repair-2-open-case.svg" alt="Desktop tower with the side panel removed, showing the motherboard, fans, power supply and cables" loading="lazy"></div>
+            <figcaption><strong>2. Open the case and inspect</strong>Take off the side panel, clean out the dust and check every part and cable inside.</figcaption>
+          </figure>
+          <figure>
+            <div class="pic"><img src="./Images/repair-3-parts.svg" alt="Close-up of a motherboard with a memory stick being inserted into its slot" loading="lazy"></div>
+            <figcaption><strong>3. Replace or upgrade parts</strong>Swap out the faulty part or upgrade it, such as adding memory, and make sure it all fits without forcing.</figcaption>
+          </figure>
+          <figure>
+            <div class="pic"><img src="./Images/repair-4-install.svg" alt="Monitor showing an operating system installation in progress, with a USB flash drive and a disc on the desk" loading="lazy"></div>
+            <figcaption><strong>4. Reformat and install software</strong>Reformat the drive, install the operating system and drivers, then the programs the customer needs.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>
